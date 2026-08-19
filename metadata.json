@@ -1,0 +1,6 @@
+{
+  "name": "Ranczo Świeca",
+  "description": "Strona internetowa Ranczo Świeca — oaza natury i spacerów z alpakami w Świecy w otoczeniu lasów i łąk.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
